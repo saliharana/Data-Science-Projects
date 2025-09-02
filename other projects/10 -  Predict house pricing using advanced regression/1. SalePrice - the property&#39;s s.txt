@@ -1,0 +1,167 @@
+1. SalePrice - the property&#39;s sale price in dollars. This is the target variable that you&#39;re
+trying to predict.
+2. MSSubClass: The building class
+3. MSZoning: The general zoning classification
+4. LotFrontage: Linear feet of street connected to property
+5. LotArea: Lot size in square feet
+6. Street: Type of road access
+7. Alley: Type of alley access
+8. LotShape: General shape of property
+9. LandContour: Flatness of the property
+10. Utilities: Type of utilities available
+11. LotConfig: Lot configuration
+12. LandSlope: Slope of property
+13. Neighborhood: Physical locations within Ames city limits
+14. Condition1: Proximity to main road or railroad
+15. Condition2: Proximity to main road or railroad (if a second is present)
+16. BldgType: Type of dwelling
+17. HouseStyle: Style of dwelling
+18. OverallQual: Overall material and finish quality
+19. OverallCond: Overall condition rating
+20. YearBuilt: Original construction date
+21. YearRemodAdd: Remodel date
+1. SalePrice - mülkün dolar cinsinden satış fiyatı. Bu, bulunduğunuz hedef değişkendir
+tahmin etmeye çalışıyoruz.
+2. MSSubClass: Yapı sınıfı
+3. MSBölgeleme: Genel imar sınıflandırması
+4. LotFrontage: Taşınmaza bağlanan caddenin doğrusal ayakları
+5. LotArea: Metrekare cinsinden parsel büyüklüğü
+6. Cadde: Yol erişim türü
+7. Sokak: Sokak erişim türü
+8. LotShape: Mülkiyetin genel şekli
+9. LandContour: Mülkün düzlüğü
+10. Yardımcı Programlar: Mevcut yardımcı programların türü
+11. LotConfig: Parti konfigürasyonu
+12. Arazi Eğimi: Mülkün eğimi
+13. Mahalle: Ames şehir sınırları içindeki fiziksel konumlar
+14. Koşul 1: Ana yola veya demiryoluna yakınlık
+15. Koşul2: Ana yola veya demiryoluna yakınlık (saniye varsa)
+16. BldgType: Konut tipi
+17. HouseStyle: Konut tarzı
+18. Genel Kalite: Genel malzeme ve kaplama kalitesi
+19. Genel Koşul: Genel durum değerlendirmesi
+20. Yapım Yılı: Orijinal yapım tarihi
+21. YearRemodAdd: Tadilat tarihi
+
+
+22. RoofStyle: Type of roof
+23. RoofMatl: Roof material
+24. Exterior1st: Exterior covering on house
+25. Exterior2nd: Exterior covering on house (if more than one material)
+26. MasVnrType: Masonry veneer type
+27. MasVnrArea: Masonry veneer area in square feet
+28. ExterQual: Exterior material quality
+29. ExterCond: Present condition of the material on the exterior
+30. Foundation: Type of foundation
+31. BsmtQual: Height of the basement
+32. BsmtCond: General condition of the basement
+33. BsmtExposure: Walkout or garden level basement walls
+34. BsmtFinType1: Quality of basement finished area
+35. BsmtFinSF1: Type 1 finished square feet
+36. BsmtFinType2: Quality of second finished area (if present)
+37. BsmtFinSF2: Type 2 finished square feet
+38. BsmtUnfSF: Unfinished square feet of basement area
+39. TotalBsmtSF: Total square feet of basement area
+40. Heating: Type of heating
+41. HeatingQC: Heating quality and condition
+
+22. RoofStyle: Çatı tipi
+23. RoofMatl: Çatı malzemesi
+24. Dış 1.: Evin dış kaplaması
+25. Dış2: Evin dış kaplaması (birden fazla malzeme varsa)
+26. MasVnrType: Yığma kaplama tipi
+27. MasVnrArea: Metrekare cinsinden duvar kaplama alanı
+28. ExterQual: Dış malzeme kalitesi
+29. ExterCond: Malzemenin dış cephedeki mevcut durumu
+30. Vakıf: Vakfın türü
+31. BsmtQual: Bodrum katının yüksekliği
+32. BsmtCond: Bodrumun genel durumu
+33. Bsmt'ye Maruz Kalma: Dışarı çıkma veya bahçe seviyesi bodrum duvarları
+34. BsmtFinType1: Bodrum bitmiş alanın kalitesi
+35. BsmtFinSF1: Tip 1 bitmiş metrekare
+36. BsmtFinType2: İkinci bitirilen alanın kalitesi (varsa)
+37. BsmtFinSF2: Tip 2 bitmiş metrekare
+38. BsmtUnfSF: Bodrum alanının tamamlanmamış metrekaresi
+39. TotalBsmtSF: Bodrum alanının toplam metrekaresi
+40. Isıtma: Isıtma türü
+41. HeatingQC: Isıtma kalitesi ve durumu
+
+42. CentralAir: Central air conditioning
+43. Electrical: Electrical system
+44. 1stFlrSF: First Floor square feet
+45. 2ndFlrSF: Second floor square feet
+46. LowQualFinSF: Low quality finished square feet (all floors)
+47. GrLivArea: Above grade (ground) living area square feet
+48. BsmtFullBath: Basement full bathrooms
+49. BsmtHalfBath: Basement half bathrooms
+50. FullBath: Full bathrooms above grade
+51. HalfBath: Half baths above grade
+52. Bedroom: Number of bedrooms above basement level
+53. Kitchen: Number of kitchens
+54. KitchenQual: Kitchen quality
+55. TotRmsAbvGrd: Total rooms above grade (does not include bathrooms)
+56. Functional: Home functionality rating
+57. Fireplaces: Number of fireplaces
+58. FireplaceQu: Fireplace quality
+59. GarageType: Garage location
+60. GarageYrBlt: Year garage was built
+61. GarageFinish: Interior finish of the garage
+62. GarageCars: Size of garage in car capacity
+63. GarageArea: Size of garage in square feet
+64. GarageQual: Garage quality
+65. GarageCond: Garage condition
+66. PavedDrive: Paved driveway
+67. WoodDeckSF: Wood deck area in square feet
+68. OpenPorchSF: Open porch area in square feet
+69. EnclosedPorch: Enclosed porch area in square feet
+70. 3SsnPorch: Three season porch area in square feet
+71. ScreenPorch: Screen porch area in square feet
+72. PoolArea: Pool area in square feet
+73. PoolQC: Pool quality
+74. Fence: Fence quality
+75. MiscFeature: Miscellaneous feature not covered in other categories
+76. MiscVal: $Value of miscellaneous feature
+77. MoSold: Month Sold
+78. YrSold: Year Sold
+79. SaleType: Type of sale
+80. SaleCondition: Condition of sale
+
+42. CentralAir: Merkezi klima
+43. Elektrik: Elektrik sistemi
+44. 1stFlrSF: Birinci Kat metrekare
+45. 2ndFlrSF: İkinci katın metrekaresi
+46. ​​LowQualFinSF: Düşük kaliteli tamamlanmış metrekareler (tüm katlar)
+47. GrLivArea: Zemin üstü (zemin) yaşam alanı metrekare
+48. BsmtFullBath: Bodrum katındaki tam banyolar
+49. BsmtHalfBath: Bodrum yarım banyolar
+50. FullBath: Zeminin üzerinde tam banyolar
+51. Yarım Banyo: Zemin üstü yarım banyolar
+52. Yatak Odası: Bodrum katının üzerindeki yatak odası sayısı
+53. Mutfak: Mutfak sayısı
+54. KitchenQual: Mutfak kalitesi
+55. TotRmsAbvGrd: Zemin üstü toplam oda (banyolar hariç)
+56. İşlevsel: Ev işlevselliği derecelendirmesi
+57. Şömineler: Şömine sayısı
+58. FireplaceQu: Şömine kalitesi
+59. Garaj Türü: Garaj konumu
+60. GarageYrBlt: Garajın yapıldığı yıl
+61. GarageFinish: Garajın iç kaplaması
+62. GarajArabalar: Araç kapasitesine göre garajın büyüklüğü
+63. GarageArea: Garajın metrekare cinsinden boyutu
+64. GarageQual: Garaj kalitesi
+65. GarageCond: Garaj durumu
+66. PavedDrive: Asfaltlanmış araba yolu
+67. WoodDeckSF: Metrekare cinsinden ahşap deck alanı
+68. OpenPorchSF: Metrekare cinsinden açık sundurma alanı
+69. Kapalı Sundurma: Metrekare cinsinden kapalı sundurma alanı
+70. 3SsnPorch: Metrekare cinsinden üç mevsim sundurma alanı
+71. ScreenPorch: Metrekare cinsinden ekran sundurma alanı
+72. PoolArea: Metrekare cinsinden havuz alanı
+73. PoolQC: Havuz kalitesi
+74. Çit: Çit kalitesi
+75. Çeşitli Özellik: Diğer kategorilerde yer almayan çeşitli özellikler
+76. MiscVal: Çeşitli özelliklerin $Değeri
+77. MoSold: Satılan Ay
+78. Satıldığı Yıl: Satıldığı Yıl
+79. SaleType: Satış türü
+80. Satış Durumu: Satış Durumu
